@@ -5,11 +5,17 @@
 
 ## 下载
 
-到 **[Releases](../../releases)** 页面下载最新版本：
+**方式一 —— 就在这个页面，最快**：
+
+点下面的文件名 → 在打开的页面点右上角 **Download**：
 
 | 文件 | 说明 |
 |---|---|
-| `litcase-<版本>-win64.zip` | Windows 64 位免安装版，解压即用（约 25 MB），**无需安装 Python** |
+| **[`litcase-0.9.3-win64.zip`](https://github.com/greedyCat12138/litcase-release/raw/main/litcase-0.9.3-win64.zip)** | Windows 64 位免安装版，解压即用（约 23 MB），**无需安装 Python** |
+
+**方式二 —— 历史版本**：到 **[Releases](../../releases)** 页面。
+
+> 仓库根目录只保留**最新一版**安装包；更早的版本都在 Releases 页面，不会丢。
 
 ## 使用
 
